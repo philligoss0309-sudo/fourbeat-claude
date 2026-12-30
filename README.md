@@ -20,8 +20,10 @@ https://philligoss0309-sudo.github.io/fourbeat/ with its own code and README in
   them in with the pads, test from any point, and share the chart as a link.
 - **Your songs.** Add music files from your own device under Menu, Your songs. The game finds the beat and makes the notes.
   Files stay on your device and work offline.
-- **Looks.** Play in the usual Stage look, on a Vector grid that bends with every hit, in Chrome, or on a pink Flip phone.
-  Choose one under Menu, Looks.
+- **Six looks.** Stage, Vector grid, Disc, PC player, Candy phone and Chrome video. The one you pick dresses every screen: menu,
+  songs, Tour, Battle, versus and results. Choose one under Menu, Looks.
+- **Battle.** Take turns with the computer on one song, throw effects at its board and swipe to block the ones it sends back.
+- **Versus and Tour effects.** Splash screens, cut-ins and callouts for lead changes, big streaks and Static's attacks.
 - **How to Play.** A short interactive tutorial, started from the menu.
 - **The menu is the stage.** The dancer, the grid and the equalizers move with the music, and Play drops the lanes in.
 - **New menu frames.** Chrome borders with parts from each dancer, and lights that follow the song.
