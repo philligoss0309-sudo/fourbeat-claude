@@ -12,6 +12,8 @@ https://philligoss0309-sudo.github.io/fourbeat/ with its own code and README in
 
 - **Tour mode.** Seven stops with an upgrade to pick after each one. Static copies of the dancers claim lanes as mini bosses,
   and the headliner is a half-Static rival. Beat them with their signal restored to unlock their neon sign look.
+- **Neon backup dancers.** Neon line dancers and phone charms join every normal song and light up as your streak grows, with new
+  lights at 25, 50 and 100. You can turn them off in the options.
 - **How to Play.** A short interactive tutorial, started from the menu.
 - **The menu is the stage.** The dancer, the grid and the equalizers move with the music, and Play drops the lanes in.
 - **New menu frames.** Chrome borders with parts from each dancer, and lights that follow the song.
