@@ -14,6 +14,8 @@ https://philligoss0309-sudo.github.io/fourbeat/ with its own code and README in
   and the headliner is a half-Static rival. Beat them with their signal restored to unlock their neon sign look.
 - **Neon backup dancers.** Neon line dancers and phone charms join every normal song and light up as your streak grows, with new
   lights at 25, 50 and 100. You can turn them off in the options.
+- **Chart editor.** Place your own notes on any of your songs, or make a new chart for a Fourbeat song. Tap notes in or play
+  them in with the pads, test from any point, and share the chart as a link.
 - **Your songs.** Add music files from your own device under Menu, Your songs. The game finds the beat and makes the notes.
   Files stay on your device and work offline.
 - **Looks.** Play in the usual Stage look, on a Vector grid that bends with every hit, in Chrome, or on a pink Flip phone.
