@@ -14,6 +14,8 @@ https://philligoss0309-sudo.github.io/fourbeat/ with its own code and README in
   and the headliner is a half-Static rival. Beat them with their signal restored to unlock their neon sign look.
 - **Neon backup dancers.** Neon line dancers and phone charms join every normal song and light up as your streak grows, with new
   lights at 25, 50 and 100. You can turn them off in the options.
+- **Looks.** Play in the usual Stage look, on a Vector grid that bends with every hit, in Chrome, or on a pink Flip phone.
+  Choose one under Menu, Looks.
 - **How to Play.** A short interactive tutorial, started from the menu.
 - **The menu is the stage.** The dancer, the grid and the equalizers move with the music, and Play drops the lanes in.
 - **New menu frames.** Chrome borders with parts from each dancer, and lights that follow the song.
