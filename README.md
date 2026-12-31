@@ -23,6 +23,10 @@ https://philligoss0309-sudo.github.io/fourbeat/ with its own code and README in
 - **Six looks.** Stage, Vector grid, Disc, PC player, Candy phone and Chrome video. The one you pick dresses every screen: menu,
   songs, Tour, Battle, versus and results. Choose one under Menu, Looks.
 - **Battle.** Take turns with the computer on one song, throw effects at its board and swipe to block the ones it sends back.
+- **Battle and Expert online.** Create a room, press Change and pick Battle to take on a friend, or set any song to Expert.
+- **Emotes.** Four quick lines from your dancer in an online room, on keys 1 to 4 or the speech bubble.
+- **Swipes, Slams and Glides everywhere.** Special moves now come up in Tour and versus too. Online, every player needs them on.
+- **Picture-in-picture.** A small window with your dancer opens during songs, Tour and versus.
 - **Versus and Tour effects.** Splash screens, cut-ins and callouts for lead changes, big streaks and Static's attacks.
 - **How to Play.** A short interactive tutorial, started from the menu.
 - **The menu is the stage.** The dancer, the grid and the equalizers move with the music, and Play drops the lanes in.
